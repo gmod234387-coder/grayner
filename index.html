@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GRAYNER | Content Rewriting & Optimization Agency</title>
+<meta name="description" content="GRAYNER rewrites, edits and optimizes content for businesses and creators. We Rewrite. You Rise.">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#080814;--bg2:#10101D;--card:#191927;--a:#FF704F;--t:#fff;--m:#B8B8C8}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth;scroll-padding-top:96px}
+body{background:var(--bg);color:var(--t);font:16px/1.65 Poppins,system-ui,sans-serif;overflow-x:hidden}
+a{color:inherit;text-decoration:none}img,svg{max-width:100%;display:block}
+.w{width:min(1180px,92%);margin:auto}section{padding:88px 0}.alt{background:var(--bg2)}
+h1,h2{text-transform:uppercase;letter-spacing:-.035em;line-height:.98;font-weight:800}
+h1{font-size:clamp(2.5rem,6.2vw,5.2rem)}h2{font-size:clamp(2.1rem,5vw,3.8rem);margin-bottom:20px}h3{font-size:1.15rem;line-height:1.3}
+p{color:var(--m);max-width:62ch}
+.btn{display:inline-block;border:0;cursor:pointer;font:600 .9rem Poppins,sans-serif;padding:13px 24px;border-radius:8px;background:linear-gradient(90deg,#ff4a2b,var(--a) 60%,#ff8a1e);color:#14070a;transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-3px);box-shadow:0 10px 30px #ff704f55}.ghost{background:none;color:var(--t);border:1px solid #ffffff44}
+:focus-visible{outline:3px solid var(--a);outline-offset:3px}
+nav{position:fixed;top:14px;left:50%;transform:translateX(-50%);width:min(1180px,94%);z-index:9;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:10px 14px 10px 22px;background:#10101de8;backdrop-filter:blur(14px);border:1px solid #ffffff1a;border-radius:16px}
+.logo{font-weight:800;letter-spacing:.02em;font-size:1.3rem}.logo b{color:var(--a)}
+#menu{display:flex;gap:22px;align-items:center;font-size:.85rem}#menu a:not(.btn):hover,#menu a.on:not(.btn){color:var(--a)}
+#burger{display:none;background:none;border:0;color:#fff;font-size:1.6rem;cursor:pointer}
+.hero{padding-top:150px;background:radial-gradient(circle at 80% 30%,#ff4a2b40,transparent 45%),radial-gradient(circle at 0 100%,#ff8a1e22,transparent 40%)}
+.two{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center}.hero p{margin:24px 0 30px}.row{display:flex;gap:12px;flex-wrap:wrap}
+.art{border-radius:14px;overflow:hidden;background:#000}.art svg{width:100%;height:100%}
+.hero .art{aspect-ratio:4/5;max-height:540px;width:100%;animation:f 7s ease-in-out infinite}@keyframes f{50%{transform:translateY(-12px)}}
+ul.lines{list-style:none;margin-top:28px}ul.lines li{padding:12px 0;border-bottom:1px dashed #ffffff26;font-weight:500}
+.g{display:grid;gap:18px;grid-template-columns:repeat(3,1fr);margin-top:36px}
+.card{background:var(--card);border-radius:14px;padding:24px;border:1px solid #ffffff0f;transition:transform .25s,border-color .25s}.card:hover{transform:translateY(-6px);border-color:var(--a)}
+.svc{position:relative;min-height:430px;padding:24px;display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden}
+.svc .art{position:absolute;inset:0;border-radius:0;transition:transform .5s}.svc:hover .art{transform:scale(1.08)}
+.svc:after{content:"";position:absolute;inset:0;background:linear-gradient(#0000 25%,#080814f5 75%)}
+.svc>div:last-child{position:relative;z-index:1}.svc p{font-size:.9rem;margin:8px 0 18px}
+.num{color:var(--a);font-weight:700;font-size:2rem}
+.steps{grid-template-columns:repeat(4,1fr);position:relative}.step{position:relative}.step i{display:grid;place-items:center;width:56px;height:56px;margin:8px 0 14px;border-radius:16px 4px;background:linear-gradient(135deg,#ff4a2b,#ff8a1e)}.step i svg{width:28px;height:28px;fill:none;stroke:#fff;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.step:not(:last-child):after{content:"";position:absolute;top:50%;left:100%;width:19px;height:2px;background:var(--a)}
+.bar{height:8px;background:#ffffff14;border-radius:9px;margin-top:18px;overflow:hidden}.bar span{display:block;height:100%;width:0;background:var(--a);transition:width 1.2s}.in .bar span{width:var(--v)}
+.stars{color:var(--a);letter-spacing:3px}.av{display:flex;gap:12px;align-items:center;margin-top:20px}.av b{width:46px;height:46px;border-radius:50%;background:var(--a);color:#14070a;display:grid;place-items:center}
+.tag{font-size:.75rem;border:1px dashed var(--a);color:var(--a);border-radius:6px;padding:2px 8px;display:inline-block;margin-bottom:12px}
+form{display:grid;gap:14px}label{font-size:.85rem;font-weight:500}
+input,select,textarea{width:100%;margin-top:6px;background:var(--bg);color:#fff;border:1px solid #ffffff26;border-radius:8px;padding:12px;font:inherit}
+.err{color:#ff9d8a;font-size:.78rem;display:block;min-height:1em}#status{color:#fff}#status a{color:var(--a);text-decoration:underline;margin-right:14px}
+footer{background:#000;padding:64px 0 28px;font-size:.88rem}footer .g{grid-template-columns:1.4fr 1fr 1fr 1.2fr;margin:0 0 36px}footer a,footer button{display:block;background:none;border:0;color:var(--m);font:inherit;cursor:pointer;text-align:left;margin-top:8px}footer a:hover,footer button:hover{color:var(--a)}
+dialog{margin:auto;max-width:520px;width:92%;background:var(--card);color:#fff;border:1px solid #ffffff26;border-radius:14px;padding:28px}dialog::backdrop{background:#000b}dialog p{margin:12px 0 20px}
+.rv{opacity:0;transform:translateY(24px);transition:.7s}.rv.in{opacity:1;transform:none}
+@media(max-width:980px){#burger{display:block}#menu{display:none;position:absolute;top:calc(100% + 8px);left:0;right:0;flex-direction:column;background:var(--bg2);padding:22px;border-radius:16px}#menu.open{display:flex}.two{grid-template-columns:1fr}.g,.steps,footer .g{grid-template-columns:1fr 1fr}.step:after{display:none}}
+@media(max-width:620px){.g,.steps,footer .g{grid-template-columns:1fr}section{padding:64px 0}.hero{padding-top:120px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<nav aria-label="Main">
+<a href="#home" class="logo">GRAY<b>NER</b></a>
+<button id="burger" aria-label="Open menu" aria-expanded="false">☰</button>
+<div id="menu"><a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#process">Our Process</a><a href="#why">Why Choose Us</a><a href="#contact">Contact</a><a href="#contact" class="btn">Get Started</a></div>
+</nav>
+<main>
+<section id="home" class="hero"><div class="w two">
+<div><h1>Transform Your Content. Elevate Your Brand.</h1>
+<p>At GRAYNER, we transform ordinary content into clear, engaging and professional communication that helps businesses and creators stand out.</p>
+<div class="row"><a class="btn" href="#services">Explore Our Services</a><a class="btn ghost" href="#contact">Get Started</a></div></div>
+<div class="art" data-art="hero"></div>
+</div></section>
+
+<section id="about" class="alt"><div class="w two rv">
+<div><h2>About GRAYNER</h2><p>We believe every piece of content has the potential to make a powerful impression. GRAYNER helps businesses, brands and creators improve their content through professional rewriting, editing and optimization services.</p>
+<ul class="lines"><li>Professional Content Rewriting</li><li>Quality-Focused Editing</li><li>SEO Content Optimization</li><li>Business Content Enhancement</li></ul></div>
+<div class="art" data-art="about" style="aspect-ratio:1"></div>
+</div></section>
+
+<section id="services"><div class="w"><h2>Our Services</h2><p>Six ways we can sharpen what you have already written.</p><div class="g" id="svc"></div></div></section>
+<section id="process" class="alt"><div class="w"><h2>Our Working Process</h2><div class="g steps" id="steps"></div></div></section>
+<section id="why"><div class="w"><h2>Why Choose GRAYNER?</h2><div class="g" id="ben"></div></div></section>
+<section id="expertise" class="alt"><div class="w"><h2>Our Expertise</h2><p>Bars show our service focus for illustration. They are not measured statistics.</p><div class="g" id="exp"></div></div></section>
+<section id="testimonials"><div class="w"><h2>Client Testimonials</h2><div class="g" id="tst"></div></div></section>
+
+<section id="contact" class="alt"><div class="w two rv">
+<div><h2>Let’s Work Together</h2><p>Have content that needs improvement? Let’s make it better.</p>
+<div class="row" style="margin-top:28px"><a class="btn" id="wa" target="_blank" rel="noopener">Chat on WhatsApp</a><a class="btn ghost" id="em">Send an email</a></div></div>
+<form id="f" class="card" novalidate>
+<label>Full Name<input name="name" autocomplete="name"><span class="err"></span></label>
+<label>Email Address<input name="email" type="email" autocomplete="email"><span class="err"></span></label>
+<label>Service Required<select name="service"><option value="">Choose a service</option></select><span class="err"></span></label>
+<label>Project Details<textarea name="details" rows="5"></textarea><span class="err"></span></label>
+<button class="btn">Submit Request</button><p id="status" role="status"></p>
+</form></div></section>
+</main>
+
+<footer><div class="w"><div class="g">
+<div><a href="#home" class="logo" style="color:#fff">GRAY<b>NER</b></a><p>We Rewrite. You Rise.</p><div id="social" class="row"></div></div>
+<div><h3>Quick Links</h3><a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#contact">Contact</a></div>
+<div><h3>Our Services</h3><a href="#services">Content Rewriting</a><a href="#services">Blog Rewriting</a><a href="#services">SEO Optimization</a><a href="#services">Website Content</a></div>
+<div><h3>Contact Information</h3><a id="fem"></a><a id="fwa" target="_blank" rel="noopener"></a><button data-legal="p">Privacy Policy</button><button data-legal="t">Terms &amp; Conditions</button></div>
+</div><p>© <span id="yr"></span> GRAYNER. All rights reserved.</p></div></footer>
+<dialog id="dlg"><h3 id="dt"></h3><p id="dp"></p><form method="dialog"><button class="btn">Close</button></form></dialog>
+
+<script>
+/* ===== EDIT THESE ===== */
+const CONFIG={
+ email:"hello@example.com",
+ whatsapp:"910000000000",   // country code + number, digits only
+ formEndpoint:"",           // e.g. your Formspree URL: https://formspree.io/f/xxxx
+ social:{Instagram:"",LinkedIn:"",X:""},
+ images:{}                  // e.g. {hero:"images/hero.jpg", s0:"images/rewrite.jpg"}
+};
+const $=s=>document.querySelector(s),all=s=>[...document.querySelectorAll(s)];
+const services=[["Content Rewriting","Improve existing content while maintaining its original meaning."],["Blog & Article Rewriting","Transform articles into engaging, readable and well-structured content."],["Website Content Optimization","Improve website copy and make it more professional."],["SEO Content Optimization","Optimize content structure, headings and search relevance."],["Product Description Rewriting","Create clear and compelling product descriptions."],["Social Media Content","Improve social media captions, posts and promotional content."]];
+
+$("#svc").innerHTML=services.map((s,i)=>`<article class="card svc rv"><div class="art" data-art="s${i}"></div><div><h3>${s[0]}</h3><p>${s[1]}</p><a href="#contact" class="btn" data-s="${s[0]}">Explore Service</a></div></article>`).join("");
+$("#steps").innerHTML=[["M12 16V4M7 9l5-5 5 5M4 15v5h16v-5","Submit Your Content","Send us the draft you want improved."],["M4 7h16M4 17h16M9 4v6M15 14v6","Share Your Requirements","Tell us your audience, tone and goal."],["M4 20l4-1L19 8l-3-3L5 16zM14 7l3 3","Professional Rewriting","We rewrite, edit and polish it."],["M4 13l5 5L20 7","Receive Your Final Content","Get your finished, ready-to-use copy."]].map((s,i)=>`<div class="card step rv"><span class="num">0${i+1}</span><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="${s[0]}"/></svg></i><h3>${s[1]}</h3><p>${s[2]}</p></div>`).join("");
+$("#ben").innerHTML=[["Professional Quality","Polished writing that reflects well on your brand."],["Clear Communication","Simple, direct language your readers follow."],["Meaningful Rewriting","Your message stays yours, only stronger."],["SEO-Friendly Content","Sensible headings and natural keyword use."],["Attention to Detail","Grammar, flow and consistency are checked."],["Client-Focused Approach","Your requirements guide every revision."]].map(b=>`<div class="card rv"><h3>${b[0]}</h3><p>${b[1]}</p></div>`).join("");
+$("#exp").innerHTML=[["Content Rewriting",95],["Blog Writing & Editing",90],["Website Copy Optimization",85],["SEO Content",80],["Grammar & Proofreading",92],["Product Descriptions",88]].map(e=>`<div class="card rv"><h3>${e[0]}</h3><div class="bar" aria-hidden="true"><span style="--v:${e[1]}%"></span></div></div>`).join("");
+$("#tst").innerHTML=["The rewritten copy reads clearly and still sounds like us.","Our articles are now much easier to read and better organised.","The product descriptions became short, clear and persuasive."].map((q,i)=>`<figure class="card rv"><span class="tag">Placeholder testimonial</span><div class="stars" aria-label="5 stars">★★★★★</div><p>“${q}”</p><figcaption class="av"><b>C${i+1}</b>Client name</figcaption></figure>`).join("");
+
+/* Custom GRAYNER illustrations; a photo set in CONFIG.images replaces them */
+const P=(d,c="#fff",w=5,o=1)=>`<path d="${d}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round" opacity="${o}"/>`;
+const R=(x,y,w,h,f="#161225",s="#ffffff40",r=16,t="")=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${r}" fill="${f}" stroke="${s}" stroke-width="2" transform="${t}"/>`;
+const O="#ff704f",Y="#ffb057";
+const ART={
+/* messy draft behind, clean rewrite in front, pen on top */
+hero:R(62,82,200,260,"#1b1626","#ffffff30",16,"rotate(-11 162 212)")+`<g transform="rotate(-11 162 212)">${P("M88 125q15-9 30 0t30 0t30 0t30 0M88 160q15 9 30 0t30 0t30 0","#fff",4,.35)+P("M84 142H232","#ff3b1f",4)}</g>`+R(128,120,205,275,"#fff8f4","none")+P("M155 165h105","#14070a",12)+P("M155 205h150M155 232h135M155 259h150M155 286h90","#8d8796",7)+P("M155 325h140","#ff704f",10)+`<g transform="rotate(38 300 310)">${R(285,190,30,130,O,"none",8)}<path d="M285 326h30l-15 40z" fill="${Y}"/></g>`,
+/* lens sharpening one line */
+about:P("M60 95h280M60 135h230M60 255h270M60 295h190M60 335h250","#fff",8,.22)+`<circle cx="205" cy="195" r="92" fill="#fff8f4" stroke="${O}" stroke-width="12"/>`+P("M150 175h110","#14070a",12)+P("M150 208h90",O,12)+P("M272 264l68 68",O,24),
+s0:R(135,95,130,165,"#fff8f4","none")+P("M160 135h80M160 165h80M160 195h55","#14070a",7)+P("M100 215C60 110 130 45 235 62M215 40l25 22-22 24",O,9)+P("M300 140c40 105-30 170-135 153M185 315l-25-22 22-24",Y,9),
+s1:P("M200 105C160 75 100 80 70 95v190c35-15 90-15 130 15 40-30 95-30 130-15V95c-30-15-90-20-130 10zv195")+P("M95 135h75M95 170h75M95 205h55M230 170h75M230 205h75M230 240h50","#fff",6,.5)+P("M230 135h75",O,12),
+s2:R(55,85,290,215)+P("M55 125h290","#fff",2,.3)+P("M78 106h1M98 106h1M118 106h1",O,10)+R(78,148,115,75,O,"none",10)+P("M215 160h105M215 185h105M215 210h65","#fff",7,.6)+R(78,245,242,30,"#ffffff18","none",8)+`<path d="M270 245l60 45-30 4-15 30z" fill="#fff" stroke="#14070a" stroke-width="4"/>`,
+s3:R(70,235,36,60,"#ffffff30","none",6)+R(122,200,36,95,"#ffffff50","none",6)+R(174,155,36,140,O,"none",6)+P("M65 195l70-55 40 18 90-85M225 70h43v43",Y,8)+`<circle cx="270" cy="220" r="55" fill="#161225cc" stroke="#fff" stroke-width="9"/>`+P("M310 260l38 38","#fff",18),
+s4:`<g transform="rotate(-18 200 185)"><path d="M75 185l70-85h170q15 0 15 15v140q0 15-15 15H145z" fill="#fff8f4"/><circle cx="135" cy="185" r="14" fill="#14070a"/>${P("M175 145h120","#14070a",14)+P("M175 190h125M175 220h90","#8d8796",8)+P("M175 248h60",O,10)}</g>`+P("M108 195C40 190 40 95 105 75",Y,4),
+s5:R(60,85,215,125,"#fff8f4","none",30)+`<path d="M100 205v50l50-48z" fill="#fff8f4"/>`+P("M95 128h140M95 165h95","#14070a",9)+R(160,185,185,115,O,"none",30)+`<path d="M300 295v45l-48-45z" fill="${O}"/>`+P("M252 270c-60-35-30-75 0-48 30-27 60 13 0 48z","#fff",7)
+};
+all("[data-art]").forEach((el,i)=>{const k=el.dataset.art,src=CONFIG.images[k];
+ if(src){el.innerHTML=`<img src="${src}" alt="" loading="lazy" style="width:100%;height:100%;object-fit:cover">`;return}
+ el.innerHTML=`<svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><radialGradient id="g${i}"><stop stop-color="#ff6a2b" stop-opacity=".75"/><stop offset="1" stop-color="#ff3b1f" stop-opacity="0"/></radialGradient></defs><rect width="400" height="500" fill="${i%2?"#0f1426":"#1a0b14"}"/><circle cx="200" cy="190" r="230" fill="url(#g${i})"/><circle cx="200" cy="190" r="165" fill="none" stroke="#ff8a1e" stroke-opacity=".35" stroke-width="2" stroke-dasharray="3 12"/>${ART[k]}</svg>`});
+
+services.forEach(s=>$("select").add(new Option(s[0],s[0])));
+all("[data-s]").forEach(a=>a.onclick=()=>$("select").value=a.dataset.s);
+const wa="https://wa.me/"+CONFIG.whatsapp,mail="mailto:"+CONFIG.email;
+$("#wa").href=$("#fwa").href=wa;$("#em").href=$("#fem").href=mail;
+$("#fem").textContent=CONFIG.email;$("#fwa").textContent="WhatsApp: +"+CONFIG.whatsapp;
+$("#social").innerHTML=Object.entries(CONFIG.social).map(([n,u])=>u?`<a href="${u}" target="_blank" rel="noopener">${n}</a>`:`<a title="Add link in CONFIG">${n}</a>`).join("");
+$("#yr").textContent=new Date().getFullYear();
+
+const menu=$("#menu"),burger=$("#burger");
+const toggle=o=>{menu.classList.toggle("open",o);burger.setAttribute("aria-expanded",o)};
+burger.onclick=()=>toggle(!menu.classList.contains("open"));
+menu.onclick=e=>{if(e.target.tagName==="A")toggle(false)};
+
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.12});
+all(".rv").forEach(e=>io.observe(e));
+const spy=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)all("#menu a:not(.btn)").forEach(a=>a.classList.toggle("on",a.hash==="#"+e.target.id))}),{rootMargin:"-45% 0px -50%"});
+all("main section").forEach(s=>spy.observe(s));
+
+const legal={p:["Privacy Policy","Placeholder: we use the details you submit only to reply to your request and deliver the work. Replace with your reviewed policy before launch."],t:["Terms & Conditions","Placeholder: scope, price, delivery time and revisions are agreed before work begins. Replace with your reviewed terms before launch."]};
+all("[data-legal]").forEach(b=>b.onclick=()=>{[$("#dt").textContent,$("#dp").textContent]=legal[b.dataset.legal];$("#dlg").showModal()});
+
+$("#f").onsubmit=async e=>{e.preventDefault();const f=e.target,st=$("#status"),d=Object.fromEntries(new FormData(f));let bad;
+ const rules={name:v=>v.trim().length>1||"Enter your full name.",email:v=>/^\S+@\S+\.\S+$/.test(v.trim())||"Enter a valid email, like name@domain.com.",service:v=>!!v||"Choose a service.",details:v=>v.trim().length>=20||"Add at least 20 characters about your project."};
+ for(const k in rules){const el=f.elements[k],r=rules[k](el.value);el.nextElementSibling.textContent=r===true?"":r;el.setAttribute("aria-invalid",r!==true);if(r!==true&&!bad)bad=el}
+ st.textContent="";if(bad)return bad.focus();
+ const text=`Name: ${d.name}\nEmail: ${d.email}\nService: ${d.service}\n\n${d.details}`,enc=encodeURIComponent(text);
+ const fallback=`<br><a href="${mail}?subject=Project%20request&body=${enc}">Send by email</a><a href="${wa}?text=${enc}" target="_blank" rel="noopener">Send on WhatsApp</a>`;
+ if(!CONFIG.formEndpoint){st.innerHTML="The form is not connected yet, so nothing has been sent. Send your request here instead:"+fallback;return}
+ const btn=f.querySelector("button");btn.disabled=true;st.textContent="Sending…";
+ try{const r=await fetch(CONFIG.formEndpoint,{method:"POST",headers:{Accept:"application/json"},body:new FormData(f)});if(!r.ok)throw 0;f.reset();st.textContent="Request sent. We will reply by email."}
+ catch{st.innerHTML="Your request could not be sent. Try again, or use:"+fallback}
+ btn.disabled=false};
+</script>
+</body>
+</html>
